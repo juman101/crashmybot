@@ -1,0 +1,35 @@
+{
+  "name": "crashmybot",
+  "version": "0.1.0",
+  "description": "Ten difficult AI callers that try to crash your AI phone receptionist",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "tsx watch --env-file-if-exists=.env src/index.ts",
+    "start": "node --env-file-if-exists=.env --import tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm test",
+    "costs": "tsx --env-file-if-exists=.env src/costs.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@hono/node-server": "^2.1.13",
+    "hono": "^5.0.5",
+    "stripe": "^23.4.0",
+    "tsx": "^4.23.16",
+    "twilio": "^6.4.1",
+    "ws": "^8.23.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/ws": "^8.18.2",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
