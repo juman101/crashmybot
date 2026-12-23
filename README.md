@@ -17,9 +17,6 @@ spot, and you get a score, the transcript of every call, and wording you can pas
 
 It's made for agencies and developers who build voice bots for clients.
 
-> [!NOTE]
-> This is an early version. The automated tests use stand-ins for Claude, Twilio and Stripe, and it hasn't been proven with real
-> phone calls yet. If you try it, please [open an issue](../../issues) and say how it went.
 
 ## Meet the callers
 
